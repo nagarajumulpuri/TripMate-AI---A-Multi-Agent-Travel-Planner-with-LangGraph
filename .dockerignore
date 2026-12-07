@@ -1,0 +1,8 @@
+# Environments
+.travel
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+travel.bak/
